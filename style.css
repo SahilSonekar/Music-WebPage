@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu&family=Varela+Round&display=swap');
+
+body{
+    background-color: antiquewhite; 
+}
+
+*{
+    margin: 0;
+    padding: 0; 
+}
+
+nav{
+    font-family: "Ubuntu", sans-serif;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    height: 65px;
+    background-color: black;
+    color: white;
+}
+
+.brand img {
+   width: 44px;
+   padding: 0.3rem;
+}
+
+nav ul li{
+    padding: 0.6rem;
+}
+
+.brand{
+    display: flex;
+    align-items: center;
+    font-family: "Varela Round", sans-serif;
+    font-weight: bolder;
+    font-size: 1.5rem;
+    padding: 0.8rem;
+}
+
+.container{
+    display: flex;
+    width: 70%;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 30px auto;
+    min-height: 72vh;
+    background-color: black;
+    color: white;
+    font-family: "Varela Round", sans-serif;  
+    background-image: url("bg.jpg");  
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.bottom{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: sticky;
+    height: 130px;
+    background-color: black;
+    bottom: 0;
+    color: white;
+}
+
+.icons{
+    margin-top: 8px;
+}
+.icons i {
+    cursor: pointer;
+    padding: 0.7rem;
+}
+
+#myProgressBar{
+    width: 80vw;
+    cursor: pointer;
+}
+
+.songitemcontainer{
+    margin-top: 35px;
+}
+
+.songs{
+    height: 50px;
+    display: flex;
+    background-color: white;
+    color: black ;
+    width: 130%;
+    margin: 12px 0;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 34px;
+}
+.songs img{
+    width: 45px;
+    margin: 0 2px;
+    border-radius: 30px;
+}
+
+.timespan{
+    margin: 0 23px;
+}
+
+.timespan i{
+    cursor: pointer;
+}
+
+.songInfo{
+    position: absolute;
+    left: 10vw;
+    font-family: 'Varela Round', sans-serif;
+}
+
+.songInfo img{
+    opacity: 0;
+    transition: opacity 0.4s ease-in;
+}
